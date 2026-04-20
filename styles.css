@@ -1,0 +1,84 @@
+/* CSS Mobile-First y Principios HCI */
+:root {
+    --color-seguro: #e8f5e9;
+    --color-alerta: #ff4c4c;
+    --color-texto-seguro: #2e7d32;
+    --color-texto-alerta: #ffffff;
+    --color-boton: #1976d2;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background-color: var(--color-seguro);
+    transition: background-color 0.5s ease; /* Affordance: transición suave pero notable */
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    text-align: center;
+}
+
+/* Modo Alerta (se activa mediante JS) */
+body.alerta-activa {
+    background-color: var(--color-alerta);
+    color: var(--color-texto-alerta);
+}
+
+header {
+    padding: 2rem 1rem;
+    flex: 0 1 auto;
+}
+
+h1 {
+    font-size: 2.5rem;
+    margin: 0;
+}
+
+#estado-texto {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-top: 0.5rem;
+    color: var(--color-texto-seguro);
+}
+
+body.alerta-activa #estado-texto {
+    color: var(--color-texto-alerta);
+}
+
+.mapa-simulado {
+    flex: 1 1 auto;
+    margin: 1rem;
+    background-color: #e0e0e0;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px dashed #9e9e9e;
+    color: #757575;
+    font-size: 1.2rem;
+}
+
+.controles {
+    padding: 2rem 1rem;
+    flex: 0 1 auto;
+}
+
+/* Baja Carga Cognitiva: Botón gigante, fácil de pulsar en pánico */
+button {
+    background-color: var(--color-boton);
+    color: white;
+    border: none;
+    border-radius: 50px;
+    padding: 1.5rem 2rem;
+    font-size: 1.5rem;
+    font-weight: bold;
+    width: 100%;
+    max-width: 400px;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+    transition: transform 0.1s;
+}
+
+button:active {
+    transform: scale(0.95);
+}
