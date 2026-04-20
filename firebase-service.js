@@ -4,13 +4,12 @@ import { getDatabase, ref, onValue, set } from "https://www.gstatic.com/firebase
 
 // 2. Configuración de Firebase
 const firebaseConfig = {
-    apiKey: "TU_API_KEY",
-    authDomain: "TU_PROYECTO.firebaseapp.com",
-    databaseURL: "https://TU_PROYECTO-default-rtdb.europe-west1.firebasedatabase.app",
-    projectId: "TU_PROYECTO",
-    storageBucket: "TU_PROYECTO.appspot.com",
-    messagingSenderId: "TU_SENDER_ID",
-    appId: "TU_APP_ID"
+  apiKey: "AIzaSyA-HyBguyyU87An5T1B3nY6JV2mKKl6Tok",
+  authDomain: "ipm-g10.firebaseapp.com",
+  projectId: "ipm-g10",
+  storageBucket: "ipm-g10.firebasestorage.app",
+  messagingSenderId: "859822041051",
+  appId: "1:859822041051:web:2e54e6c0be69d78ccc69fe"
 };
 
 // Inicializar Firebase
