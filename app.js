@@ -29,6 +29,8 @@ btnLuz.addEventListener('click', () => {
             setTimeout(() => {
                 btnLuz.innerText = textoOriginal;
                 btnLuz.style.backgroundColor = "var(--color-boton)";
+                // Devolvemos el estado a reposo para poder volver a activar la alerta luego
+                enviarComandoAlDispositivo("reposo");
             }, 2000);
         })
         .catch((error) => console.error("Error al enviar comando: ", error));

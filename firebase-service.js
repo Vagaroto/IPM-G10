@@ -6,6 +6,7 @@ import { getDatabase, ref, onValue, set } from "https://www.gstatic.com/firebase
 const firebaseConfig = {
   apiKey: "AIzaSyA-HyBguyyU87An5T1B3nY6JV2mKKl6Tok",
   authDomain: "ipm-g10.firebaseapp.com",
+  databaseURL: "https://ipm-g10-default-rtdb.europe-west1.firebasedatabase.app",
   projectId: "ipm-g10",
   storageBucket: "ipm-g10.firebasestorage.app",
   messagingSenderId: "859822041051",
